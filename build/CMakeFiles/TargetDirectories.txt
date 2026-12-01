@@ -1,0 +1,4 @@
+/Users/danj/gitrepos/fair_seat/build/CMakeFiles/fairseat.dir
+/Users/danj/gitrepos/fair_seat/build/CMakeFiles/fairseat_server.dir
+/Users/danj/gitrepos/fair_seat/build/CMakeFiles/edit_cache.dir
+/Users/danj/gitrepos/fair_seat/build/CMakeFiles/rebuild_cache.dir

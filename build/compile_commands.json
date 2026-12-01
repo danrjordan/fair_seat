@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/danj/gitrepos/fair_seat/build",
+  "command": "/usr/bin/c++ -I/Users/danj/gitrepos/fair_seat/include -g -std=c++20 -arch arm64 -o CMakeFiles/fairseat.dir/src/ReservationEngine.cpp.o -c /Users/danj/gitrepos/fair_seat/src/ReservationEngine.cpp",
+  "file": "/Users/danj/gitrepos/fair_seat/src/ReservationEngine.cpp",
+  "output": "CMakeFiles/fairseat.dir/src/ReservationEngine.cpp.o"
+},
+{
+  "directory": "/Users/danj/gitrepos/fair_seat/build",
+  "command": "/usr/bin/c++ -I/Users/danj/gitrepos/fair_seat/include -g -std=c++20 -arch arm64 -o CMakeFiles/fairseat_server.dir/apps/server_main.cpp.o -c /Users/danj/gitrepos/fair_seat/apps/server_main.cpp",
+  "file": "/Users/danj/gitrepos/fair_seat/apps/server_main.cpp",
+  "output": "CMakeFiles/fairseat_server.dir/apps/server_main.cpp.o"
+}
+]
